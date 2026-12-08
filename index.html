@@ -25,7 +25,7 @@ button:hover{transform:translateY(-1px)}
 <div class="actions"><button class="copy" onclick="copySummary()">Copy</button><button class="wa" onclick="shareWhatsApp()">WhatsApp</button></div>
 </div>
 <script>
-const employees=["Arul [DIGITAL]","Arun [MDA]","Devasena [DIGITAL]","Eben [DIGITAL]","Hari [DIGITAL]","Joel [MDA]","Joseph Leo [DIGITAL]","Logeshraj [DIGITAL SDH]","Mathesh [GAT]","Prasanna [DIGITAL]","Ram kumar [DIGITAL]","Rufus Joel [GAT]","Sadeesh [MDA]","Silvanus [MDA]","Srinivasan [DIGITAL]","Stefina [MDA]","Subhasri [MDA]","Sudharsan [MDA]","Suresh TPSk [DH]","Yuvaraj [MDA SDH]"];
+const employees=["Arul [DIGITAL]","Arun [MDA]","Bhargavan [DIGITAL], "Devasena [DIGITAL]","Eben [DIGITAL]","Hari [DIGITAL]","Joel [MDA]","Joseph Leo [DIGITAL]","Logeshraj [DIGITAL SDH]","Mathesh [GAT]","Prasanna [DIGITAL]","Ram kumar [DIGITAL]","Rufus Joel [GAT]","Sadeesh [MDA]","Silvanus [MDA]","Srinivasan [DIGITAL]","Stefina [MDA]","Subhasri [MDA]","Sudharsan [MDA]","Suresh TPSk [DH]","Yuvaraj [MDA SDH]"];
 const leaveTypes=["CL","SL","COFF","CVL","PL","LC 1 hour","LC 2 hours","2nd Half coming","On Duty for Training","On Duty for Supplier Demo"];
 const lc=document.getElementById("leaveContainer"),planned=document.getElementById("planned"),actual=document.getElementById("actual"),summary=document.getElementById("summary"),attendanceDate=document.getElementById("attendanceDate");
 attendanceDate.valueAsDate=new Date();updateDay();attendanceDate.addEventListener("change",updateDay);function updateDay(){const d=new Date(attendanceDate.value);const days=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];dayLabel.textContent="Day : "+days[d.getDay()];}
